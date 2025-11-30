@@ -8,9 +8,10 @@ After clicking the GitHub link provided in Canvas, you will arrive on the reposi
 
 **Screenshot 1.1 — GitHub Repository Homepage**
 
+
 <img width="1448" height="713" alt="Screenshot 2025-11-30 at 2 19 52 PM" src="https://github.com/user-attachments/assets/6e4b1ddd-1dab-4f30-a861-0fd76db2e895" />
 
-
+---
 
 * **OPTION A — Download the Project as ZIP**
     * Download the ZIP File
@@ -32,7 +33,7 @@ The unzipped folder should contain the standard Android project structure
 <img width="917" height="435" alt="Screenshot 2025-11-30 at 2 22 11 PM" src="https://github.com/user-attachments/assets/53686fbc-d44d-4c59-b4aa-2fb6641a84be" />
 
 
-
+---
 * **OPTION B — Clone the Project Using GitHub Link**
     * On GitHub, Copy the HTTPS URL
     * Open Android Studio
@@ -54,7 +55,7 @@ Android Studio will fetch and open the project automatically
 <img width="806" height="647" alt="Screenshot 2025-11-30 at 2 24 50 PM" src="https://github.com/user-attachments/assets/e6203ff9-fe11-4a6e-9b34-af56a9fe8782" />
 
 
-
+---
 ### Step 2 - Open the Project in Android Studio
 After downloading or cloning, Android Studio will prompt to open the project.
 1. Select the extracted or cloned TrashTalk project folder
@@ -67,7 +68,7 @@ After downloading or cloning, Android Studio will prompt to open the project.
 
 <img width="1396" height="872" alt="Screenshot 2025-11-30 at 2 25 30 PM" src="https://github.com/user-attachments/assets/8ad43f6a-a857-40f5-88b0-6639fc7eec5b" />
 
-
+---
 ### Step 3 - Run the Application
 Select a Device
 1. Connect a physical Android device (USB debugging ON)
@@ -76,14 +77,22 @@ OR launch an Android Emulator
 
 Screenshot 1.7 — Device/Emulator Selected
 
+<img width="1390" height="842" alt="Screenshot 2025-11-30 at 3 38 27 PM" src="https://github.com/user-attachments/assets/fba4011b-527f-433c-a511-021d099c97c0" />
+
+
+
 Build & Run the App
-1. Click the Run ▶ button in Android Studio
-2. The app will install and automatically launch on the device
-3.Before running Gemini features, ensure that a valid Gemini API key is placed in the GEMINI_API_KEY variable inside MainActivity.kt
+1. Before running Gemini features, ensure that a valid Gemini API key is placed in the GEMINI_API_KEY variable inside MainActivity.kt
 
 Located at - app/src/main/java/com/example/cvproject2/MainActivity.kt
 
-4.The app runs end-to-end once a valid Gemini API key is placed in GEMINI_API_KEY.
+2. The app runs end-to-end once a valid Gemini API key is placed in GEMINI_API_KEY.
+
+3. Click the Run ▶ button in Android Studio
+
+4. The app will install and automatically launch on the device
+
+
 
 Screenshot 1.8 —Update your GEMINI_API_KEY in MainActivity.kt
 
