@@ -1,4 +1,4 @@
-# Swction 1 – Execution Instructions
+# Section 1 – Execution Instructions
 
 This section explains how to download, open, and run the TrashTalk Android App after clicking the GitHub link submitted in Canvas.
 
@@ -80,7 +80,15 @@ Build & Run the App
 1. Click the Run ▶ button in Android Studio
 2. The app will install and automatically launch on the device
 3.Before running Gemini features, ensure that a valid Gemini API key is placed in the GEMINI_API_KEY variable inside MainActivity.kt
+
 Located at - app/src/main/java/com/example/cvproject2/MainActivity.kt
+
 4.The app runs end-to-end once a valid Gemini API key is placed in GEMINI_API_KEY.
 
-Screenshot 1.8 — TrashTalk App Launch Screen
+Screenshot 1.8 —Update your GEMINI_API_KEY in MainActivity.kt
+
+<img width="1396" height="872" alt="Screenshot 2025-11-30 at 3 29 30 PM" src="https://github.com/user-attachments/assets/c22d3d8a-ee52-4602-a487-e7318ced6430" />
+
+
+
+Screenshot 1.9 — TrashTalk App Launch Screen
