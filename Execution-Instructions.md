@@ -1,4 +1,4 @@
-# SECTION 1 – Execution Instructions
+# Swction 1 – Execution Instructions
 
 This section explains how to download, open, and run the TrashTalk Android App after clicking the GitHub link submitted in Canvas.
 
