@@ -2,7 +2,7 @@
 
 The TrashTalk Android project is a single–module Android app (app) that uses an ONNX model (trash.onnx) for waste detection and calls the Gemini API for recycling advice. Below is a description of the main files and how they fit together.
 
-### Gradle & Configuration
+### 1 - Gradle & Configuration
 
 * build.gradle.kts
 
@@ -16,7 +16,7 @@ This file tells Gradle which modules belong to the project and includes the app 
 
 This TOML file centralizes the versions of the Android Gradle plugin, Kotlin, and library dependencies. The app’s build scripts read versions from here, including agp = "8.13.1", which may need to be adjusted if Android Studio does not support that plugin version.
 
-### App Module Build & ProGuard
+### 2 - App Module Build & ProGuard
 
 * app/build.gradle.kts
 
@@ -26,19 +26,19 @@ This is the module-level Gradle script for the Android app. It sets the namespac
 
 This file is where code shrinking and obfuscation rules would go for release builds. In the current project it contains the default template and is not heavily customized, so most logic remains unobfuscated and easy to debug.
 
-### Android Manifest & App Metadata
+### 3 - Android Manifest & App Metadata
 
 * app/src/main/AndroidManifest.xml
 
 The manifest declares the app package (com.example.cvproject2), required permissions (CAMERA and INTERNET), and hardware features. It registers MainActivity as the launcher activity and GeminiResultsActivity as a secondary screen, and configures a FileProvider so the camera can safely write captured images for detection.
 
-### Model & Assets
+### 4 - Model & Assets
 
 * app/src/main/assets/trash.onnx
 
 This ONNX file is the trained YOLO-style model used for waste object detection. MainActivity loads this model at runtime with ONNX Runtime, and the model’s outputs drive the bounding boxes and class predictions shown in the UI.
 
-### Kotlin Code (Main Application Logic)
+### 5 - Kotlin Code (Main Application Logic)
 
 * app/src/main/java/com/example/cvproject2/MainActivity.kt
 
@@ -48,7 +48,7 @@ MainActivity is the core of the app. It manages camera and gallery input, fixes 
 
 GeminiResultsActivity is a simple results screen that receives the Gemini response text and a list of detected objects via Intent extras. It applies a dark-themed UI, shows a header with a back button, and displays the detected item summary and Gemini’s recycling suggestions in scrollable text views. Pressing the back button returns the user to MainActivity.
 
-### Layouts & UI Resources
+### 6 - Layouts & UI Resources
 
 * app/src/main/res/layout/activity_main.xml
 
@@ -86,7 +86,7 @@ These vector drawable files define the launcher icon layers for the app. They ar
 
 These folders contain the different density versions of the launcher icon (regular and round). They are standard Android launcher assets and simply control how the app icon looks on various screen densities.
 
-### Testing Files
+### 7 - Testing Files
 
 * app/src/test/java/com/example/cvproject2/ExampleUnitTest.kt
 
