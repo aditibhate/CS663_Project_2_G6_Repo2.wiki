@@ -94,10 +94,19 @@ Located at - app/src/main/java/com/example/cvproject2/MainActivity.kt
 
 
 
-Screenshot 1.8 —Update your GEMINI_API_KEY ( Gemini 2.0 pro should be enabled ) in MainActivity.kt
+Screenshot 1.8 — Update your GEMINI_API_KEY ( Gemini 2.0 pro should be enabled ) in MainActivity.kt
 
 <img width="1396" height="872" alt="Screenshot 2025-11-30 at 3 29 30 PM" src="https://github.com/user-attachments/assets/c22d3d8a-ee52-4602-a487-e7318ced6430" />
 
 
 
 Screenshot 1.9 — TrashTalk App Launch Screen
+
+<img width="1396" height="872" alt="Screenshot 2025-11-30 at 10 21 36 PM" src="https://github.com/user-attachments/assets/2a165eb1-7937-4545-bb21-fc0726a66ede" />
+Description of above image: Initial Gui 
+
+<img width="1396" height="872" alt="Screenshot 2025-11-30 at 10 22 10 PM" src="https://github.com/user-attachments/assets/4beab889-de15-46a7-a1e0-96d2ceffbd17" />
+Description of above image: GUI when objects are detected
+
+<img width="1396" height="872" alt="Screenshot 2025-11-30 at 10 22 41 PM" src="https://github.com/user-attachments/assets/f149e7ca-1475-4e51-b1ac-8221ba969fe8" />
+Description of above image: GUI when recycling tips are given
