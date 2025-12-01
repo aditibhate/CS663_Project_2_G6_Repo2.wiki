@@ -8,4 +8,4 @@ Overall, the object detection pipeline, ONNX model inference, and Gemini prompti
 
 # Section 5 - Youtube Presentation
 
-Link for Presentation
+Link for Presentation: [https://youtu.be/84LVER6963w?si=dfIhsP6bqZN4GOxB](https://youtu.be/84LVER6963w?si=dfIhsP6bqZN4GOxB)
