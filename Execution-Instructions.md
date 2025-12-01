@@ -94,7 +94,7 @@ Located at - app/src/main/java/com/example/cvproject2/MainActivity.kt
 
 
 
-Screenshot 1.8 —Update your GEMINI_API_KEY in MainActivity.kt
+Screenshot 1.8 —Update your GEMINI_API_KEY ( Gemini 2.0 pro should be enabled ) in MainActivity.kt
 
 <img width="1396" height="872" alt="Screenshot 2025-11-30 at 3 29 30 PM" src="https://github.com/user-attachments/assets/c22d3d8a-ee52-4602-a487-e7318ced6430" />
 
